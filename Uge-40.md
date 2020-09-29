@@ -32,3 +32,5 @@ Gruppelokale Ø29-508-2, kl.17:15-18:00
 * * Vi fortæller om gruppens valgte verdensmål og nuværende problemstilling
 * Hvordan går det?
 * Hvad skal vi lave?
+
+**Resume:**
