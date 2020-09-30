@@ -46,3 +46,25 @@ Gruppelokale Ø29-508-2, kl.17:15-18:00
 * Teori: Skal ikke inddrages.
 * Metoder: Okay på nuværende tidspunkt.
 * Tidsplan: Lav en der er mere detaljeret end semesterplanen, men ikke for detaljeret. Tidsplanen for implementeringsfasen.
+
+***
+
+# Onsdag, 30/9-2020, gruppemøde
+
+**Lokation og tid:**
+Gruppelokale, kl.14:00-15:00
+
+**Dagsorden:**
+* Arbejde på problemgrundlaget ud fra Runes feedback
+* Planlægning af videre arbejde
+
+**Resume:**
+* Gruppen har lavet en tidsplan
+* Gruppen har rettet tirsdags arbejde på baggrund af Runes feedback
+* Næste møde (udover det planlagte arbejde tirsdag) er onsdag d. 7/10, kl. 14-16. 
+
+**Opgaver:**
+* Indledningen skal færdiggøres (deadline søndag). Abdullahi. Frederik retter. 
+* Problemtræet skal færdiggøres og tegnes (deadline søndag). Anton færdiggører problemtræet. Mikkel tegner det.
+* Posteren skal laves (deadline tirsdag 6/10 kl. 12:00). Frederik laver posteren. Jakub retter. 
+* Projektgrundlaget skal udarbejdes i LaTeX (deadline fredag 9/10). Anton forsøger.
