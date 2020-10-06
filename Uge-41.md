@@ -9,80 +9,80 @@
 
 **Resume:**
 
-**Gruppe T6-1**
+> **Gruppe T6-1**
 
-**Godt**
+> **Godt**
 
-Godt og overskueligt layout. Man kan hurtigt finde informationen. 
+> Godt og overskueligt layout. Man kan hurtigt finde informationen. 
 
-God problemformulering. 
+> God problemformulering. 
 
-**Mindre godt**
+> **Mindre godt**
 
-For mange underspørgsmål?
+> For mange underspørgsmål?
 
-Afgrænsningen kan fx inkludere om det er de miljø- eller klimamæssige konsekvenser, der er fokus på. 
+> Afgrænsningen kan fx inkludere om det er de miljø- eller klimamæssige konsekvenser, der er fokus på. 
 
-Problemtræ er en del af problemanalysen (står også i metoden)
+> Problemtræ er en del af problemanalysen (står også i metoden)
 
-Der mangler noget på tidsplanen?
+> Der mangler noget på tidsplanen?
 
-**Gruppe T6-2**
+> **Gruppe T6-2**
 
-**Godt**
+> **Godt**
 
-Flotte farver
+> Flotte farver
 
-God problemformulering
+> God problemformulering
 
-**Mindre godt**
+> **Mindre godt**
 
-"For omkring 20 år siden, kunne man købe en computer, som ville holde i 5-6 år, men i dag, udvikles teknologien så hurtigt at denne tidsperiode er nedskåret markant." Dette udsagn rejser en del spørgsmål. Hvorfor kan de ikke holde 5-6 år i dag, og hvor kommer det tal fra? Hvad betyder det, at de kan "holde" sig?
+> "For omkring 20 år siden, kunne man købe en computer, som ville holde i 5-6 år, men i dag, udvikles teknologien så hurtigt at denne tidsperiode er nedskåret markant." Dette udsagn rejser en del spørgsmål. Hvorfor kan de ikke holde 5-6 år i dag, og hvor kommer det tal fra? Hvad betyder det, at de kan "holde" sig?
 
-Problemanalysen slutter midt i en sætning.
+> Problemanalysen slutter midt i en sætning.
 
-Layoutet har dårlig overskuelighed, rækkefølgen er meget underlig (1, 2, 3, 5, 6, 4?)
+> Layoutet har dårlig overskuelighed, rækkefølgen er meget underlig (1, 2, 3, 5, 6, 4?)
 
-Afgrænsning: 
+> Afgrænsning: 
 
-6. metode. "På figuren..." hvilken figur?
+> 6. metode. "På figuren..." hvilken figur?
 
-**Gruppe T6-3**
+> **Gruppe T6-3**
 
-**Godt**
+> **Godt**
 
-Problemformuleringen er god nok
+> Problemformuleringen er god nok
 
-**Mindre godt**
+> **Mindre godt**
 
-Der mangler et gruppenavn et eller andet sted
+> Der mangler et gruppenavn et eller andet sted
 
-Introduktionen skal give noget baggrundsinfo, i stedet for bare at forklare hvorfor I har valgt emnet. 
+> Introduktionen skal give noget baggrundsinfo, i stedet for bare at forklare hvorfor I har valgt emnet. 
 
-Ingen problemanalyse?
+> Ingen problemanalyse?
 
-Bestem jer, om I vil skrive fejlernæring eller underernæring. I skriver i afgrænsningen at det kun er underernæring, derfor burde I måske benytte dette alle steder. 
+> Bestem jer, om I vil skrive fejlernæring eller underernæring. I skriver i afgrænsningen at det kun er underernæring, derfor burde I måske benytte dette alle steder. 
 
-Underspørgsmålene lægger kun op til baggrundsinfoen. De har ikke noget med selve spillet at gøre. 
+> Underspørgsmålene lægger kun op til baggrundsinfoen. De har ikke noget med selve spillet at gøre. 
 
-Tidsplanen er rimelig uspecifik
+> Tidsplanen er rimelig uspecifik
 
-Ingen konkrete metoder i metodeafsnittet?
+> Ingen konkrete metoder i metodeafsnittet?
 
-**Gruppe T6-5**
+> **Gruppe T6-5**
 
-**Godt**
+> **Godt**
 
-Flot problemtræ
+> Flot problemtræ
 
-God problemanalyse
+> God problemanalyse
 
-Let læselig og overskueligt. 
+> Let læselig og overskueligt. 
 
-**Mindre godt**
+> **Mindre godt**
 
-UML-diagram hører ikke med til projektgrundlaget?
+> UML-diagram hører ikke med til projektgrundlaget?
 
-Det at I har valgt at fokusere på økonomisk ulighed, burde næsten indgå i jeres problemformulering, og ikke kun afgrænsningen, da det er så centralt. 
+> Det at I har valgt at fokusere på økonomisk ulighed, burde næsten indgå i jeres problemformulering, og ikke kun afgrænsningen, da det er så centralt. 
 
-Indholdet af problemtræet er ikke særlig specifikt. Mangler lidt forklaring
+> Indholdet af problemtræet er ikke særlig specifikt. Mangler lidt forklaring
