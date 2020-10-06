@@ -12,4 +12,4 @@
 **Resume:**
 * [Feedback til de andre grupper](https://www.notion.so/Poster-feedback-fe16e9dd960f4c23baef865a8843a15d)
 * Feedback til os:
-Indledning for lang, og for overfladisk. Verifikation for tynd. Må gerne fylde en lille smule mere. Afgrænsning, problemformulering, underspøgsmål gode. Metode må gerne foldes lidt mere ud. 
+Indledning for lang, og for overfladisk. Verifikation for tynd. Må gerne fylde en lille smule mere. Afgrænsning, problemformulering, underspøgsmål gode. Metode må gerne foldes lidt mere ud. Evt. tilføj klassediagram af World of Zuul
