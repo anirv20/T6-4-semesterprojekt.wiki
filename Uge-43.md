@@ -12,3 +12,10 @@
 * Abdullahi og Jakub manglede
 * Opdateret tidsplan
 * Udarbejdet et udkast til en programspecifikation
+
+# Tirsdag, 20/10-2020, gruppemøde
+**Lokation og tid:** Gruppelokale Ø29-508-2, kl. 15:00-17:00
+
+**Resume:**
+* Analysefase (krav- og programspecifikation)
+* Næste møde er torsdag d. 22/10 kl. 10:00-12:00(?)
