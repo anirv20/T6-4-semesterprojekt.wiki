@@ -7,7 +7,8 @@
 **Dagsorden:**
 * Begynd på 1. iteration af projektet (det faglige vidensgrundlag og design af løsningen)
 * Evt. forbedrelse af tidsplanen baseret på de nye deadlines.
-* 
 
 **Resume:**
 * Abdullahi og Jakub manglede
+* Opdateret tidsplan
+* Udarbejdet et udkast til en programspecifikation
