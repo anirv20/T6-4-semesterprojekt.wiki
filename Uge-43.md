@@ -25,3 +25,6 @@
 
 **Dagsorden:**
 * Designfasen (Verb/noun, CNC, UML)
+
+**Resume:**
+* Vi har lavet Verb/noun metode, filtrering af verb/noun, kommet med foreløbige kandidater til klasser og metoder, samt begyndt på CRC-kort.
