@@ -21,7 +21,7 @@
 * Næste møde er torsdag d. 22/10 kl. 10:00-12:00(?)
 
 # Torsdag, 22/10-2020, gruppemøde
-**Lokation og tid:** Gruppelokale XXX-XXX-XX, kl. 10:00-12:00(?)
+**Lokation og tid:** Gruppelokale Ø29-508-2, kl. 10:00-12:00(?)
 
 **Dagsorden:**
 * Designfasen (Verb/noun, CNC, UML)
