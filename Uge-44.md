@@ -5,6 +5,7 @@
 * Videre arbejde på designfasen (CRC og UML)
 
 **Resume:**
+* CRC-kort er blevet færdiggjort. Begyndelse på klassediagram
 
 # Tirsdag, 27/10-2020, gruppemøde
 **Lokation og tid:** Gruppelokale Ø29-508-2, kl. 10:00-14:15(?)
