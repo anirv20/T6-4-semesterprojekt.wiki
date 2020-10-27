@@ -16,6 +16,7 @@
 
 **Resume:**
 * Færdiggørelse af klassediagram og CRC-kort
+* 
 
 # Tirsdag, 27/10-2020, vejledermøde
 **Lokation og tid:** Gruppelokale Ø29-508-2, kl. 14:15-15:00
@@ -27,8 +28,21 @@
 * Hvordan går det?
 * Hvad skal vi lave?
 
+**Referat:**
+* Kravspecifikationen er tilstrækkelig
+* Kravene bør indgå i tidsplanen i en prioriteret rækkefølge efter kritikalitet
+* Verb/noun-metoden er analyse (CRC er design)
+* Definer hvilke krav der tilhører iteration 1 og iteration 2. Iteration 2 kan godt indeholde flere og nye krav
+* Ændre navnet på "Interface"-klassen
+* 2. iteration bør primært være fokuseret på GUI, da dette tager lang tid
+* Overvej at send en tidsplan og prioritering
+
 # Onsdag, 28/10-2020, gruppemøde
 **Lokation og tid:** Gruppelokale Ø29-508-2, kl. 14:15-16:00
+
+**Dagsorden:**
+* Implementeringsfasen
+* Feedback til midtvejsgrupperepræsentantsmøde
 
 **Forberedelse:**
 * Læs op på HashMaps (og ENUM)
