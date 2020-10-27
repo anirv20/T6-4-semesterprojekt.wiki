@@ -27,3 +27,8 @@
 * Hvordan går det?
 * Hvad skal vi lave?
 
+# Onsdag, 28/10-2020, gruppemøde
+**Lokation og tid:** Gruppelokale Ø29-508-2, kl. 14:15-16:00
+
+**Forberedelse:**
+* Læs op på HashMaps (og ENUM)
