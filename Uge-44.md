@@ -14,12 +14,16 @@
 * Færdiggørelse af designfasen
 * Start på implementeringsfasen
 
+**Resume:**
+* Færdiggørelse af klassediagram og CRC-kort
+
 # Tirsdag, 27/10-2020, vejledermøde
 **Lokation og tid:** Gruppelokale Ø29-508-2, kl. 14:15-15:00
 
 **Dagsorden:**
 * Hvad har vi lavet?
 * Feedback på kravspecifikation
+* Spørgsmål: Lagdeling af interface
 * Hvordan går det?
 * Hvad skal vi lave?
 
