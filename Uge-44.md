@@ -38,7 +38,7 @@
 * Overvej at send en tidsplan og prioritering
 
 # Onsdag, 28/10-2020, gruppemøde
-**Lokation og tid:** Gruppelokale Ø29-508-2, kl. 14:15-16:00
+**Lokation og tid:** Gruppelokale Ø20-604b-2, kl. 14:00-16:00
 
 **Dagsorden:**
 * Implementeringsfasen
