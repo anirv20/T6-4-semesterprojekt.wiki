@@ -43,6 +43,13 @@
 **Dagsorden:**
 * Implementeringsfasen
 * Feedback til midtvejsgrupperepræsentantsmøde
+* Planlægning af iteration 1
 
 **Forberedelse:**
 * Læs op på HashMaps (og ENUM)
+
+**Resume:**
+* Vi har fået styr på Github.
+* Vi har lavet "nice to have" programspecifikation
+* Vi har planlagt implementeringsfasen
+* Vi har opdateret WoZ-frameworket og implementeret Economy-, PowerPlant-, og WindTurbine-klasserne. 
