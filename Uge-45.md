@@ -9,3 +9,4 @@
 **Resume:**
 * Diskuterede ændringer
 * Lavede 2 merges ind i `development`
+* Implementerede buyPowerPlants() metoden
