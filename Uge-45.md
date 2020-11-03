@@ -10,3 +10,15 @@
 * Diskuterede ændringer
 * Lavede 2 merges ind i `development`
 * Implementerede buyPowerPlants() metoden
+
+# Tirsdag, 3/11-2020, gruppemøde
+**Lokation og tid:** Gruppelokale Ø29-508-2, kl. 11:00-15:00
+
+#Tirsdag, 3/11-2020, vejledermøde
+**Lokation og tid:** Gruppelokale Ø29-508-2, kl. 15:00-15:45
+
+**Dagsorden:**
+* Hvad har vi lavet?
+* Feedback på "planlægning af 1. iteration"
+* Hvordan går det?
+* Hvad skal vi lave?
