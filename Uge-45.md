@@ -17,8 +17,18 @@
 #Tirsdag, 3/11-2020, vejledermøde
 **Lokation og tid:** Gruppelokale Ø29-508-2, kl. 15:00-15:45
 
+**Resume:**
+* Tilføjelser af funktionalitet.
+* Java-helvede
+
 **Dagsorden:**
 * Hvad har vi lavet?
 * Feedback på "planlægning af 1. iteration"
 * Hvordan går det?
 * Hvad skal vi lave?
+
+**Resume:**
+* Præsentation på tirsdag, skal bestå af en live-demo og præsentation af funktionalitet. 
+* Aflevering består af overskrifter som er udfyldt med det vi har.
+* Tidsplan kunne mangle en form for kronologi/prioritering ift. kravlisten. 
+* Den endelige rapport skal indeholde en opdateret version af klassediagrammet. 
