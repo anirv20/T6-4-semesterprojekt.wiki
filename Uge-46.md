@@ -1,0 +1,20 @@
+# Mandag, 9/11-2020, gruppemøde
+**Lokation og tid:** Gruppelokale Ø22-604-1, kl. 12:00-14:00
+
+**Resume:**
+* Gennemgang af opgaver fra sidst
+* Fortsat arbejde
+* Forberedelse af præsentation tirsdag
+
+**Opgaver:**
+* Beskrive designvalg - Abdullahi og Jakub
+* Dokumentere valg i implementeringsfasen (eksempelvis hvor projektet afviger fra designfasen) - Anton
+* Beskrive dele af kodens funktionalitet og skriv kommentarer i koden - Mikkel og Frederik
+
+# Tirsdag, 10/11-2020, gruppemøde
+**Lokation og tid:** kl. 13:00-14:15
+
+# Tirsdag, 10/11-2020, midtvejsseminar
+**Lokation og tid:** Zoom, kl. 14:15
+
+# Onsdag, 11/11-2020, gruppemøde
