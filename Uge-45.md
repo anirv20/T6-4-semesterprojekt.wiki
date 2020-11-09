@@ -39,10 +39,12 @@
 **Resume:**
 * Færdiggjort iteration 1 funktionalitet.
 * Opgaver til næste gang:
-Rapportskrivning.
-Uddyb teorien. Anton
+Rapportskrivning. Uddyb teorien. Anton
+
 Uddyb analysemetoder. Mikkeæ
+
 Uddyb designmetoder (og valg). Abdullahi
+
 Begynd på dokumentation af implementeringsfasen. Jakub og Frederik
 (Fx udfra designfasen: Hvorfor passer koden ikke med UML-diagrammet, hvilke valg har vi truffet)
 * Næste møde er mandag
