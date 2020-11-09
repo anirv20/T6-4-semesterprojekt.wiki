@@ -33,7 +33,7 @@
 * Tidsplan kunne mangle en form for kronologi/prioritering ift. kravlisten. 
 * Den endelige rapport skal indeholde en opdateret version af klassediagrammet. 
 
-#Onsdag, 4/11-2020, gruppemøde
+# Onsdag, 4/11-2020, gruppemøde
 **Lokation og tid:** Gruppelokale Ø32-600a-2, kl. 12:00-14:00
 
 **Resume:**
