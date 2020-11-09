@@ -39,6 +39,7 @@
 **Resume:**
 * Færdiggjort iteration 1 funktionalitet.
 * Opgaver til næste gang:
+
 Rapportskrivning. Uddyb teorien. Anton
 
 Uddyb analysemetoder. Mikkeæ
