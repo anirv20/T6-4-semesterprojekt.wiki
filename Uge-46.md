@@ -26,5 +26,6 @@
 
 **Referat:**
 * Feedback: Tusindtals seperator på tal.
+* Til vejledermøde næste uge: Læs op på 3-layer architecture. På søndag, send evt. et forslag til præsentation/domæne lags opdeling. 
 
 # Onsdag, 11/11-2020, gruppemøde
