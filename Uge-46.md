@@ -22,6 +22,9 @@
 1. Fortæl om planer for at udvide spillet.
 
 # Tirsdag, 10/11-2020, midtvejsseminar
-**Lokation og tid:** Zoom og Gruppelokale Ø29-508-2, kl. 14:15-...
+**Lokation og tid:** Zoom og Gruppelokale Ø29-508-2, kl. 14:15-15:00
+
+**Referat:**
+* Feedback: Tusindtals seperator på tal.
 
 # Onsdag, 11/11-2020, gruppemøde
