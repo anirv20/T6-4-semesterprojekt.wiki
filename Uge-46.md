@@ -12,9 +12,16 @@
 * Beskrive dele af kodens funktionalitet og skriv kommentarer i koden - Mikkel og Frederik
 
 # Tirsdag, 10/11-2020, gruppemøde
-**Lokation og tid:** kl. 13:00-14:15
+**Lokation og tid:** Gruppelokale Ø29-508-2, kl. 13:00-14:15
+
+**Referat:**
+* Planlagt Zoom-præsentation.
+1. Præsentation af projektet og verdensmålet.
+1. Live-demo af spil.
+1. Fortæl om PowerPlant-klassen og arv.
+1. Fortæl om planer for at udvide spillet.
 
 # Tirsdag, 10/11-2020, midtvejsseminar
-**Lokation og tid:** Zoom, kl. 14:15
+**Lokation og tid:** Zoom og Gruppelokale Ø29-508-2, kl. 14:15-...
 
 # Onsdag, 11/11-2020, gruppemøde
