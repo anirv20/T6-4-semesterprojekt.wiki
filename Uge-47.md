@@ -5,3 +5,8 @@
 * Evaluere opgaver fra sidst
 * Arbejde videre på 2. iteration
 * Påbegynde GUI
+
+**Resume:**
+* Opgaver:
+
+Beskriv og forklar tanker bag GUI-designet. 
