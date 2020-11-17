@@ -10,3 +10,5 @@
 * Opgaver:
 
 Beskriv og forklar tanker bag GUI-designet, brugervenlighed og hvordan det lever op til kravet.
+
+Beskriv og forklar valg truffet under SceneBuilder processen (ex. valg af layout panes)
