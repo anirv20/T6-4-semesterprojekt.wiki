@@ -2,3 +2,6 @@
 **Lokation og tid:** Gruppelokale Ø29-508-2, kl. 11:00-15:45
 
 **Dagsorden:**
+* Evaluere opgaver fra sidst
+* Arbejde videre på 2. iteration
+* Påbegynde GUI
