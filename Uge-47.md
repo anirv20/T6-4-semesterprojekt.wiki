@@ -9,6 +9,10 @@
 **Resume:**
 * Opgaver:
 
-Beskriv og forklar tanker bag GUI-designet, brugervenlighed og hvordan det lever op til kravet.
+Beskriv og forklar tanker bag GUI-designet, brugervenlighed og hvordan det lever op til kravet (NF-04): Mikkel
 
-Beskriv og forklar valg truffet under SceneBuilder processen (ex. valg af layout panes)
+Beskriv og forklar valg truffet under SceneBuilder processen (ex. valg af layout panes og controllers): Jakub og Abdullahi
+
+Lav sprites: Anton
+
+Mere forklarende tekst og kommentarer: Frederik
