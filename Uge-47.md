@@ -9,4 +9,4 @@
 **Resume:**
 * Opgaver:
 
-Beskriv og forklar tanker bag GUI-designet. 
+Beskriv og forklar tanker bag GUI-designet, brugervenlighed og hvordan det lever op til kravet.
