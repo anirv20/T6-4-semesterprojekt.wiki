@@ -1,4 +1,4 @@
-# Tirsdag, 23/11-2020, gruppemøde
+# Mandag, 23/11-2020, gruppemøde
 **Lokation og tid:** Gruppelokale Ø5-616a-2, kl. 10:30-13:00
 
 **Dagsorden:**
@@ -6,3 +6,13 @@
 
 **Resume:**
 * Vi har ordnet lagdeling af klasser.
+
+# Tirsdag, 24/11-2020, vejledermøde
+**Lokation og tid:** Gruppelokale Ø22-508-2, kl. 16:00-16:45
+
+**Dagsorden:**
+* Hvad har vi lavet?
+* Hvordan går det?
+* Hvad skal vi lave?
+
+**Resume:**
