@@ -16,3 +16,6 @@
 * Hvad skal vi lave?
 
 **Resume:**
+* Nedskriv som det mindste "beslutningsgrundlag" undervejs. Ex prioritering. Primært beslutninger som har at gøre med domænelaget.
+* Skriv fx om bevægelse af spilleren.
+* Send gerne et rapport-udsnit til Rune til næste gang. 
