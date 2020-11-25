@@ -24,6 +24,7 @@
 **Lokation og tid:** Gruppelokale Ø22-508-2, kl. 11:30-14:00
 
 **Resume:**
+* Arbejdet videre på GUI
 
 **Opgaver:**
 * Tusindtals separatorer til tal display - Frederik
