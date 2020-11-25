@@ -19,3 +19,15 @@
 * Nedskriv som det mindste "beslutningsgrundlag" undervejs. Ex prioritering. Primært beslutninger som har at gøre med domænelaget.
 * Skriv fx om bevægelse af spilleren.
 * Send gerne et rapport-udsnit til Rune til næste gang. 
+
+# Onsdag, 25/11-2020, gruppemøde
+**Lokation og tid:** Gruppelokale Ø22-508-2, kl. 11:30-14:00
+
+**Resume:**
+
+**Opgaver:**
+* Tusindtals separatorer til tal display - Frederik
+* Skriv et afsnit i rapporten om bevægelse af spilleren - hvilke tanker gjorde vi om det? Hvilke fordele og ulemper har det? Hvordan løste vi det, implementeringsmæssigt?  - Abdullahi og Jakub
+* Ændre google docs-dokumentet så det bliver til den endelige rapport - indsæt overskrifter, og ret rækkefølgen - Anton
+* Færdiggør kortet - Anton
+* Buy, Sell, Upgrade, Next Turn knappernes funktionalitet - Mikkel. 
