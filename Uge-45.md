@@ -1,5 +1,5 @@
 # Mandag, 2/11-2020, gruppemøde
-**Lokation og tid:** Gruppelokale Ø22-604-1 Plads B, kl. 12:00-14:00
+**Tid:** kl. 12:00-14:00
 
 **Forberedelse:**
 * Find relevant faglig information om: Priser, energiproduktion (Gigawatt), CO2-forurening (vindmøller, kulkraftværk og atomkraft): Anton
@@ -12,14 +12,14 @@
 * Implementerede buyPowerPlants() metoden
 
 # Tirsdag, 3/11-2020, gruppemøde
-**Lokation og tid:** Gruppelokale Ø29-508-2, kl. 11:00-15:00
+**Tid:** kl. 11:00-15:00
 
 **Resume:**
 * Tilføjelser af funktionalitet.
 * Java-helvede
 
 # Tirsdag, 3/11-2020, vejledermøde
-**Lokation og tid:** Gruppelokale Ø29-508-2, kl. 15:00-15:45
+**Tid:** kl. 15:00-15:45
 
 **Dagsorden:**
 * Hvad har vi lavet?
@@ -34,7 +34,7 @@
 * Den endelige rapport skal indeholde en opdateret version af klassediagrammet. 
 
 # Onsdag, 4/11-2020, gruppemøde
-**Lokation og tid:** Gruppelokale Ø32-600a-2, kl. 12:00-14:00
+**Tid:** kl. 12:00-14:00
 
 **Resume:**
 * Færdiggjort iteration 1 funktionalitet.
