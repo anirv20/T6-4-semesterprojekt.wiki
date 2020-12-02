@@ -1,5 +1,5 @@
 # Mandag, 23/11-2020, gruppemøde
-**Lokation og tid:** Gruppelokale Ø5-616a-2, kl. 10:30-13:00
+**Tid:** kl. 10:30-13:00
 
 **Dagsorden:**
 * Ordne lagdeling af klasser
@@ -21,7 +21,7 @@
 * Send gerne et rapport-udsnit til Rune til næste gang. 
 
 # Onsdag, 25/11-2020, gruppemøde
-**Lokation og tid:** Gruppelokale Ø22-508-2, kl. 11:30-14:00
+*Tid:** kl. 11:30-14:00
 
 **Resume:**
 * Arbejdet videre på GUI
