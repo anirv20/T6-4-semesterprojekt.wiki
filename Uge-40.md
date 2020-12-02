@@ -1,7 +1,7 @@
 # Tirsdag, 29/9-2020, gruppemøde
 
-**Lokation og tid:**
-Gruppelokale Ø29-508-2, kl. 12:00-17:15 og kl. 18:00-18:15
+**Tid:**
+kl. 12:00-17:15 og kl. 18:00-18:15
 
 **Forberedelse:**
 * Lav e-tivitet 05 og e-tivitet 06
@@ -24,8 +24,8 @@ Gruppelokale Ø29-508-2, kl. 12:00-17:15 og kl. 18:00-18:15
 
 # Tirsdag, 29/9-2020, vejledermøde
 
-**Lokation og tid:**
-Gruppelokale Ø29-508-2, kl.17:15-18:00
+**Tid:**
+kl.17:15-18:00
 
 **Dagsorden:**
 * Endelig godkendelse af vejleder- og samarbejdskontrakt af alle gruppemedlemmer
@@ -51,8 +51,8 @@ Gruppelokale Ø29-508-2, kl.17:15-18:00
 
 # Onsdag, 30/9-2020, gruppemøde
 
-**Lokation og tid:**
-Gruppelokale, kl.14:00-15:00
+**Tid:**
+kl.14:00-15:00
 
 **Dagsorden:**
 * Arbejde på problemgrundlaget ud fra Runes feedback
