@@ -1,5 +1,5 @@
 # Tirsdag, 17/11-2020, gruppemøde
-**Lokation og tid:** Gruppelokale Ø29-508-2, kl. 11:00-15:45
+**Tid:** kl. 11:00-15:45
 
 **Dagsorden:**
 * Evaluere opgaver fra sidst
@@ -18,7 +18,7 @@ Lav sprites: Anton
 Mere forklarende tekst og kommentarer: Frederik
 
 # Tirsdag, 17/11-2020, vejledermøde
-**Lokation og tid:** Gruppelokale Ø29-508-2 og Zoom, kl. 15:45-16:30
+**Tid:** kl. 15:45-16:30
 
 **Dagsorden:**
 * Hvad har vi lavet?
