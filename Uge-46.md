@@ -1,5 +1,5 @@
 # Mandag, 9/11-2020, gruppemøde
-**Lokation og tid:** Gruppelokale Ø22-604-1, kl. 12:00-14:00
+**Tid:** kl. 12:00-14:00
 
 **Resume:**
 * Gennemgang af opgaver fra sidst
@@ -12,7 +12,7 @@
 * Beskrive dele af kodens funktionalitet og skriv kommentarer i koden - Mikkel og Frederik
 
 # Tirsdag, 10/11-2020, gruppemøde
-**Lokation og tid:** Gruppelokale Ø29-508-2, kl. 13:00-14:15
+**Tid:** kl. 13:00-14:15
 
 **Referat:**
 * Planlagt Zoom-præsentation.
@@ -29,7 +29,7 @@
 * Til vejledermøde næste uge: Læs op på 3-layer architecture. På søndag, send evt. et forslag til præsentation/domæne lags opdeling. 
 
 # Onsdag, 11/11-2020, gruppemøde
-**Lokation og tid:** Gruppelokale Ø22-604-1, kl. 14:00-15:00
+**Tid:** kl. 14:00-15:00
 
 **Dagsorden:**
 * Forbered opdeling af præsentation/domæne laget
