@@ -1,5 +1,5 @@
 # Mandag, 26/10-2020, gruppemøde
-**Lokation og tid:** Gruppelokale Ø22-604-0 Plads B, kl. 12:00-14:00
+**Tid:** kl. 12:00-14:00
 
 **Dagsorden:**
 * Videre arbejde på designfasen (CRC og UML)
@@ -16,10 +16,9 @@
 
 **Resume:**
 * Færdiggørelse af klassediagram og CRC-kort
-* 
 
 # Tirsdag, 27/10-2020, vejledermøde
-**Lokation og tid:** Gruppelokale Ø29-508-2, kl. 14:15-15:00
+**Tid:** kl. 14:15-15:00
 
 **Dagsorden:**
 * Hvad har vi lavet?
@@ -38,7 +37,7 @@
 * Overvej at send en tidsplan og prioritering
 
 # Onsdag, 28/10-2020, gruppemøde
-**Lokation og tid:** Gruppelokale Ø20-604B-1, kl. 14:00-16:00
+**Tid:** kl. 14:00-16:00
 
 **Dagsorden:**
 * Implementeringsfasen
