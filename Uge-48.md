@@ -8,7 +8,7 @@
 * Vi har ordnet lagdeling af klasser.
 
 # Tirsdag, 24/11-2020, vejledermøde
-**Lokation og tid:** Gruppelokale Ø22-508-2, kl. 16:00-16:45
+**Tid:** kl. 16:00-16:45
 
 **Dagsorden:**
 * Hvad har vi lavet?
@@ -21,7 +21,7 @@
 * Send gerne et rapport-udsnit til Rune til næste gang. 
 
 # Onsdag, 25/11-2020, gruppemøde
-*Tid:** kl. 11:30-14:00
+**Tid:** kl. 11:30-14:00
 
 **Resume:**
 * Arbejdet videre på GUI
