@@ -28,3 +28,10 @@
 * Feedback
 * Hvad skal vi lave?
 * Hvor omfattende skal testfasen være i rapporten?
+
+**Resume:**
+* Slet command line interface præsentationslag, hvis ikke det vedligeholdes. Forklar i rapporten.
+* Metode: "Hvordan anvender vi teori?"
+* Design: "Her er det konkrete vi har tænkt os at gøre indenfor metoden?"
+* Testfasen: Egen test. Grundlæggende test - fx med familiemedlemmer. Overordnet brugerundersøgelse.
+* Send evt. et par sider til feedback. 
