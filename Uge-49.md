@@ -1,4 +1,4 @@
-# Tirsdag, 02/12-2020, gruppemøde
+# Tirsdag, 01/12-2020, gruppemøde
 **Tid:** kl. 11:00-14:00
 
 **Resume:**
@@ -11,3 +11,20 @@
 * Vi har lavet bug fixes:
 * Pop up window virker nu
 * Indicator bar virker nu
+
+# Torsdag, 03/12-2020, gruppemøde
+**Tid:** kl. 11:00-14:30
+
+**Resume:**
+* Vi har lavet bug fixes.
+* Vi har implementeret events.
+
+# Torsdag, 03/12-2020, vejledermøde
+**Tid:** kl. 14:30-15:15
+
+**Dagsorden:**
+* Hvad har vi lavet?
+* Hvordan går det?
+* Feedback
+* Hvad skal vi lave?
+* Hvor omfattende skal testfasen være i rapporten?
