@@ -35,3 +35,13 @@
 * Design: "Her er det konkrete vi har tænkt os at gøre indenfor metoden?"
 * Testfasen: Egen test. Grundlæggende test - fx med familiemedlemmer. Overordnet brugerundersøgelse.
 * Send evt. et par sider til feedback. 
+
+# Fredag, 04/12-2020, gruppemøde
+**Tid:** kl. 11:00-14:00
+
+**Resume:**
+* Vi har arbejdet videre på metodeafsnittet. 
+* To do: Lav et nyt opdateret klassediagram. Abdullahi
+* To do: Skriv afsnit om Version control i metode afsnittet. Frederik
+* To do: Skriv afsnit om Design af GUI i metode. Mikkel
+* To do: Skriv et afsnit om testfasen i metode. Anton
