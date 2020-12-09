@@ -19,4 +19,14 @@
 * Pas på med opdelingen af faser - analyse, problemanalyse, osv.
 * Vær kritisk overfor det vi beskriver - pas på med at "belære" censor og eksaminator. Sørg for at det har en mening, og at vi benytter det vi skriver.
 * Det er okay at aflevere koden som et projekt zip.
-* Send en iterationsbeskrivelse og revideret metodeafsnit. 
+* Send en iterationsbeskrivelse og revideret metodeafsnit.
+
+# Onsdag, 09/12-2020, gruppemøde
+**Tid:** 10:00-12:00
+
+**Resume:**
+* Gruppen har opdateret og færdiggjort metodeafsnit.
+* Scene builder/FXML: Mikkel
+* Opdateret klassediagram: Abdullahi og Jakub
+* Event handling: Frederik
+* Event manager: Anton
