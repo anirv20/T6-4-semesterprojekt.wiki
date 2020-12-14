@@ -30,3 +30,25 @@
 * Opdateret klassediagram: Abdullahi og Jakub
 * Event handling: Frederik
 * Event manager: Anton
+
+# Onsdag, 10/12-2020, gruppemøde
+**Tid:** 12:00-14:00
+
+**Dagsorden:**
+* Sæt den sidste hånd på koden
+* Aflever koden
+
+**Resume:**
+* Koden er blevet afleveret
+
+# Fredag, 11/12-2020, gruppemøde
+**Tid:** 10:00-11:30
+
+**Resume:**
+* Iteration #2 af klassediagrammet er blevet færdiggjort.
+* Uddelegeret opgaver til mandag
+* Opgave 1: Skriv tekst til klassediagrammet: Abdullahi
+* Opgave 2: Skriv om implementeringen af player movement: Jakub
+* Opgave 3: Skriv om koden til eventManager(): Mikkel
+* Opgave 4: Skriv om det færdige produkt: Frederik
+* Opgave 5: Skriv en perspektivering: Anton
