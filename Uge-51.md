@@ -19,5 +19,8 @@
 * Feedback på #1 iteration og revideret metodeafsnit
 * Hvordan går det?
 * Hvad skal vi lave?
-
 * Ekstra spørgsmål: Bliver den online, og hvordan kommer det til at foregå? Hvor omfattende skal "Redaktionelt" afsnittet være? Underskrift?
+
+**Resume:**
+* Online eksamen: Lav en gruppe præsentation online - koordiner en måde at præsenter **spil** og projekt, sådan at alle får lov til at tale. Sørg for at øve det. Der skal være webcam på. Ha' styr på teknikken. Efter gruppe præsentation bliver vi taget ind individuelt. Vi kan bestemme rækkefølge hvis vi sender det til Rune (7. januar). Vi bliver spurgt "Er der noget du synes er særlig vigtigt" og kan vise noget kode på Zoom. Til sidst får vi enten en fælles evaluering og karakter individuelt, eller fælles evaluering og karakter mens alle er til stede. Hav webcam og studiekort med - test at man kan se det på webcam. 
+* 
