@@ -11,7 +11,7 @@
 **Resume:**
 * Skrevet forord, resume, redaktionelt, skrevet konklusion, skrevet om map design, rettet og tilføjet i andre afsnit.
 
-# Tirsdag, 16/12-2020, vejledermøde
+# Tirsdag, 15/12-2020, vejledermøde
 **Tid:** 15:00-15:45
 
 **Dagsorden:**
@@ -31,3 +31,20 @@
 * Fjern steder hvor der står "UML"
 * Redaktionelt: Vi bestemmer selv.
 * Underskrift skal med.
+
+# Onsdag, 16/12-2020, gruppemøde
+**Tid: ** 11:00-13:00
+
+**Resume:**
+* Gruppen har arbejdet videre på rapport, bl.a. redaktionelt
+
+# Torsdag, 17/12-2020, gruppemøde
+
+**To do:**
+1. Kigge faglig vidensgrundlag igennem
+2. Figur/billede tekst
+3. Bilag
+4. Flyt tabeller i bilag
+5. Er billederne læselige
+6. Læsevejledning
+7. Flere code snippets
